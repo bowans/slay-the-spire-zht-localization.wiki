@@ -30,3 +30,5 @@
   * ```"It costs 0 this turn."``` -> ```"該牌在本回合耗能變為0。"```
 * next turn: 下回合
   * ```"Next turn gain !B! Block."``` -> ```"在下回合獲得 !B! 點 格擋 "```
+* this relic: 這件遺物
+  * ```This relic remains to be seen.``` -> ```"這件遺物還沒有見過"```
